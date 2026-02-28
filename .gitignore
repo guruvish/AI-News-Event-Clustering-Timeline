@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Large files
+*.csv
+*.parquet
+*.zip
+*.mp4
+
+# Virtual env
+venv/
+.env
+
+# Output folders
+outputs/
+data/
+
+# VSCode
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
